@@ -103,6 +103,7 @@ ndk::ScopedAStatus Vibrator::perform(Effect effect, EffectStrength strength, con
     if (!status.isOk()) {
         return status;
     }
+    activate(0);
     setAmplitude(amplitude);
 
     ms = effectToMs(effect, &status);
